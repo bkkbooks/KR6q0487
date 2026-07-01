@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6q0487/j/v1/juan/0
+seq: 0
+front:
+  text: 佛語御禪師語録敘佛語徹御吾姪嘉陽范氏子也得法於慧覺法兄和尚御侍師終身雖寒暑順逆百折摧而無墮容憾其福不逮慧未展雙桂之道而早夭其存日亦不喜人記録其語嗣法門人輿若乘憨之秀等於暇日竊記機緣法語略數則葺成編帙余忽見而深目之觀其說法為人處言溫氣和咸從涵養醞藉中流出洵有大過於人者識者其鑑諸時甲寅仲春花朝之日華巖聖可德玉敘
+  hash: sha256:aaa1eaa0e599fa849ffb65ef3e4120a165d8a71174ec1011df2c81cad0a99013
+  markers:
+  - {type: 其他, offset: 0, content: 敘, id: KR6q0487_J_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛語御禪師語錄
+  edition:
+    short: j
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J35/J35nB341.xml
+    old_id: J35nB341
+hash: sha256:85ad32d97c384fbe1a2a3f96bfaef39e4be63cb22b7eb58a47607815932ee634

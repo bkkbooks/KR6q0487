@@ -1,0 +1,373 @@
+canonical_identifier: bkk:krp/KR6q0487/v1
+canonical_location: https://kanripo.org/bkk/KR6q0487/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛語御禪師語錄
+  identifiers:
+    alt_id:
+    - J35nB341
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J35/J35nB341.xml
+    old_id: J35nB341
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0487_000.yaml, hash: 'sha256:85ad32d97c384fbe1a2a3f96bfaef39e4be63cb22b7eb58a47607815932ee634'}
+  - {seq: 1, filename: KR6q0487_001.yaml, hash: 'sha256:0b1788eff42578f591663debcdfa734e71e495e1d0edc5f6e5f01df22c140b78'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0487_000.markers.yaml, hash: 'sha256:61a5b8b8b6f5061de753daebde96cebe5e2a58b30f7bfb1b8025df658316829e'}
+  - {seq: 1, role: markers, filename: assets/KR6q0487_001.markers.yaml, hash: 'sha256:eb30906685b771e5c054c52b193117c4df99506ad566f25b5d35c76997b23069'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0487_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 2724
+  label: 佛語御禪師錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-2
+    span:
+    - body
+    - 301
+    - 301
+  label: 法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-3
+    span:
+    - body
+    - 303
+    - 303
+  label: 示白拈禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-4
+    span:
+    - body
+    - 625
+    - 625
+  label: 示可心戒子
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-5
+    span:
+    - body
+    - 722
+    - 722
+  label: 示萬庥禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-6
+    span:
+    - body
+    - 866
+    - 866
+  label: 示徒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-7
+    span:
+    - body
+    - 921
+    - 921
+  label: 佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-8
+    span:
+    - body
+    - 1191
+    - 1191
+  label: 眾偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-9
+    span:
+    - body
+    - 1193
+    - 1193
+  label: 與非篆禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-10
+    span:
+    - body
+    - 1226
+    - 1226
+  label: 示立卓禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-11
+    span:
+    - body
+    - 1259
+    - 1259
+  label: 示劍衡李居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-12
+    span:
+    - body
+    - 1293
+    - 1293
+  label: 與大死靈禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-13
+    span:
+    - body
+    - 1327
+    - 1327
+  label: 示不夢行者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-14
+    span:
+    - body
+    - 1360
+    - 1360
+  label: 圓通示明也何居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-15
+    span:
+    - body
+    - 1426
+    - 1426
+  label: 與輿若乘禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-16
+    span:
+    - body
+    - 1456
+    - 1456
+  label: 復松宇李居士偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-17
+    span:
+    - body
+    - 1674
+    - 1674
+  label: 與憨之秀禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-18
+    span:
+    - body
+    - 1708
+    - 1708
+  label: 送別湖巖道兄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-19
+    span:
+    - body
+    - 1742
+    - 1742
+  label: 弔蒼峨道兄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-20
+    span:
+    - body
+    - 1803
+    - 1803
+  label: 訪琇峨道兄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-21
+    span:
+    - body
+    - 1848
+    - 1848
+  label: 壽湖巖道兄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-22
+    span:
+    - body
+    - 1893
+    - 1893
+  label: 訪雪波座主
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-23
+    span:
+    - body
+    - 1954
+    - 1954
+  label: 向日葵
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-24
+    span:
+    - body
+    - 2013
+    - 2013
+  label: 照鏡石
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-25
+    span:
+    - body
+    - 2072
+    - 2072
+  label: 盤石生蓮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-26
+    span:
+    - body
+    - 2189
+    - 2189
+  label: 道傍梅次韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-27
+    span:
+    - body
+    - 2250
+    - 2250
+  label: 新月
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-28
+    span:
+    - body
+    - 2280
+    - 2280
+  label: 紅梅
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-29
+    span:
+    - body
+    - 2310
+    - 2310
+  label: 破氈帽次韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-30
+    span:
+    - body
+    - 2343
+    - 2343
+  label: 應時歌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-31
+    span:
+    - body
+    - 2538
+    - 2538
+  label: 四威儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0487_J_001-mulu-32
+    span:
+    - body
+    - 2605
+    - 2605
+  label: 未示寂前書自感偈
+  type: mulu
+  level: 1
+hash: sha256:9b5c7593d29ea60aae0494c44a0992ce2dd396c5e092913d1956d9f4c1d4b5e5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
