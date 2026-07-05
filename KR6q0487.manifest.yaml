@@ -21,11 +21,11 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0487_000.yaml, hash: 'sha256:85ad32d97c384fbe1a2a3f96bfaef39e4be63cb22b7eb58a47607815932ee634'}
-  - {seq: 1, filename: KR6q0487_001.yaml, hash: 'sha256:0b1788eff42578f591663debcdfa734e71e495e1d0edc5f6e5f01df22c140b78'}
+  - {seq: 0, filename: KR6q0487_000.yaml, hash: 'sha256:076e52d4e02528574e39a79787986a924de35c1dd8658bc288e45ad847be1b7d'}
+  - {seq: 1, filename: KR6q0487_001.yaml, hash: 'sha256:06ecfe6804ba3292c2cec9f8684c7dae10f8493e380c1a8f93df55e8bb2ecb1e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0487_000.markers.yaml, hash: 'sha256:61a5b8b8b6f5061de753daebde96cebe5e2a58b30f7bfb1b8025df658316829e'}
-  - {seq: 1, role: markers, filename: assets/KR6q0487_001.markers.yaml, hash: 'sha256:eb30906685b771e5c054c52b193117c4df99506ad566f25b5d35c76997b23069'}
+  - {seq: 0, role: markers, filename: assets/KR6q0487_000.markers.yaml, hash: 'sha256:acc00b9de8321fba9730d43792f1de0cb3cb9838afbadf1d8dae1d435e22cca3'}
+  - {seq: 1, role: markers, filename: assets/KR6q0487_001.markers.yaml, hash: 'sha256:b1d70f4d39967cdfebd01756dd4d745944115a8e4c7237e3dfba7bfab55f9869'}
 table_of_contents:
 - ref:
     seq: 0
@@ -367,7 +367,4 @@ table_of_contents:
   label: 未示寂前書自感偈
   type: mulu
   level: 1
-hash: sha256:9b5c7593d29ea60aae0494c44a0992ce2dd396c5e092913d1956d9f4c1d4b5e5
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a12a6e44ca5420470ed963bfe66ab4c424188462fc07fa6571c30a83d1fe41e2
